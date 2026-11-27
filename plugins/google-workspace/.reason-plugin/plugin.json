@@ -1,7 +1,7 @@
 {
   "name": "google-workspace",
   "displayName": "Google Workspace",
-  "description": "Send Gmail; read and manage Calendar events and availability; transfer Google Drive files of any size that you pick or Reason saves. Reading Gmail and searching all of Google Drive are not available yet: Google is reviewing Reason's request.",
+  "description": "Send Gmail, manage Calendar events and transfer Drive files with one Google connection. Mailbox search, Gmail drafts and full Drive search require additional permissions offered in internal workspaces.",
   "homepage": "https://workspace.google.com",
   "docs": "https://developers.google.com/workspace",
   "logo": "logo.svg",
