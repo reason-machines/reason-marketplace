@@ -1275,6 +1275,7 @@
     "./plugins/don-licitacion",
     "./plugins/donestate",
     "./plugins/doola",
+    "./plugins/doordash",
     "./plugins/doorledge",
     "./plugins/dopost-chatgpt-marketplace",
     "./plugins/doppler-secrets",

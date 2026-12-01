@@ -1,0 +1,14 @@
+{
+  "name": "doordash",
+  "displayName": "DoorDash",
+  "description": "Search restaurants, build carts and order DoorDash delivery from your own DoorDash account through DoorDash's hosted MCP server.",
+  "homepage": "https://www.doordash.com",
+  "docs": "https://developer.doordash.com/docs/mcp/tutorials/get_started",
+  "logo": "https://cdn.doordash.com/static/img/favicon@2x.ico",
+  "auth": "oauth",
+  "mcpServers": {
+    "doordash": {
+      "url": "https://openapi.doordash.com/mcp/consumer"
+    }
+  }
+}

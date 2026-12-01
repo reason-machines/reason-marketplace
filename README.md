@@ -10,7 +10,7 @@ software engineer, as open source.
 server, such as Linear, Sentry, Notion, Stripe, or Supabase, so a session can read
 issues, check logs, query a database, or update a ticket while it works.
 
-This repository lists 5257 plugins. It is the public catalog of what Reason offers; it holds
+This repository lists 5258 plugins. It is the public catalog of what Reason offers; it holds
 no credentials and no code that runs in your workspace.
 
 ## Add a Reason
@@ -1455,6 +1455,7 @@ Open an issue with the provider's name and its MCP server URL.
 | [Don Licitación](plugins/don-licitacion) | Find public tenders in Spain. | None | `https://donlicitacion.es/conector/chatgpt/mcp` |
 | [DoneState](plugins/donestate) | Governed coding with proof. | OAuth | `https://donestate.proofandstate.com/mcp` |
 | [doola](plugins/doola) | Form your US LLC in minutes. | OAuth | `https://mcp.doola.com/` |
+| [DoorDash](plugins/doordash) | Search restaurants, build carts and order DoorDash delivery from your own DoorDash account through DoorDash's hosted MCP server. | OAuth | `https://openapi.doordash.com/mcp/consumer` |
 | [doorledge](plugins/doorledge) | Send rental receipts to review. | OAuth | `https://www.doorledge.com/api/mcp` |
 | [dopost](plugins/dopost-chatgpt-marketplace) | Plan and publish social posts. | OAuth | `https://mcp.dopost.co/mcp` |
 | [Doppler](plugins/doppler-secrets) | Let agents read the secrets you share from Doppler projects and configs. | API key | `https://mcp.reasonmachines.com/doppler/mcp` |
