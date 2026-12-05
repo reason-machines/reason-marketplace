@@ -1,0 +1,17 @@
+{
+  "name": "social-x",
+  "displayName": "X",
+  "description": "Connect your X account to schedule and publish posts through Reason Social.",
+  "homepage": "https://x.com",
+  "docs": "https://reason.bot/docs/social-connectors",
+  "logo": "logo.svg",
+  "auth": "api_key",
+  "mcpServers": {
+    "social-x": {
+      "url": "https://social.reason.bot/api/reason/mcp/x",
+      "headers": {
+        "Authorization": "Bearer $REASON_SOCIAL_MCP_KEY"
+      }
+    }
+  }
+}

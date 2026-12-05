@@ -1,0 +1,16 @@
+{
+  "name": "bluesky",
+  "displayName": "Bluesky",
+  "description": "Connect your Bluesky account with an app password to schedule and publish posts through Reason Social.",
+  "homepage": "https://bsky.app",
+  "docs": "https://reason.bot/docs/social-connectors",
+  "auth": "api_key",
+  "mcpServers": {
+    "bluesky": {
+      "url": "https://social.reason.bot/api/reason/mcp/bluesky",
+      "headers": {
+        "Authorization": "Bearer $REASON_SOCIAL_MCP_KEY"
+      }
+    }
+  }
+}

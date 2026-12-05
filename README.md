@@ -10,7 +10,7 @@ software engineer, as open source.
 server, such as Linear, Sentry, Notion, Stripe, or Supabase, so a session can read
 issues, check logs, query a database, or update a ticket while it works.
 
-This repository lists 5259 plugins. It is the public catalog of what Reason offers; it holds
+This repository lists 5261 plugins. It is the public catalog of what Reason offers; it holds
 no credentials and no code that runs in your workspace.
 
 ## Add a Reason
@@ -776,6 +776,7 @@ Open an issue with the provider's name and its MCP server URL.
 | [BLS OEWS by 1102tools](plugins/bls-oews-by-1102tools) | Explore occupational wages. | None | `https://bls-oews.1102tools.com/mcp` |
 | [Bluedot](plugins/bluedot) | Search and review meetings. | OAuth | `https://app.bluedothq.com/api/v1/mcp` |
 | [Blueprint Studio](plugins/blueprint-studio) | Images that match your brand. | OAuth | `https://tools.blueprintstudio.ai/api/mcp` |
+| [Bluesky](plugins/bluesky) | Connect your Bluesky account with an app password to schedule and publish posts through Reason Social. | API key | `https://social.reason.bot/api/reason/mcp/bluesky` |
 | [BluTranslate](plugins/blutranslate) | Translate PDFs and documents. | OAuth | `https://mcp.bluente.com/mcp` |
 | [BoardMark](plugins/boardmark) | Issues, sprints and team docs. | OAuth | `https://mcp.boardmark.ai/mcp` |
 | [boardroomlist.com](plugins/boardroomlist) | Senior jobs at the Fortune 500. | None | `https://boardroomlist.com/api/mcp` |
@@ -5333,8 +5334,9 @@ Open an issue with the provider's name and its MCP server URL.
 | [Writrex SEO](plugins/writrex-seo) | SEO audits for websites. | None | `https://seo.writrex.com/mcp` |
 | [WyvStudio](plugins/wyvstudio) | Branded video without a shoot. | OAuth | `https://app.wyvstudio.com/mcp` |
 | [WZRD](plugins/wzrd-rooms) | Make proposals, portals & more. | OAuth | `https://wzrd.to/api/mcp` |
-| [X](plugins/x) | Search posts, read timelines, look up users, and read bookmarks. | OAuth | `https://api.x.com/mcp` |
+| [X](plugins/social-x) | Connect your X account to schedule and publish posts through Reason Social. | API key | `https://social.reason.bot/api/reason/mcp/x` |
 | [X Ads](plugins/x-ads) | Read ad campaigns and advertising performance. | OAuth | `https://ads-api.x.com/mcp` |
+| [X search](plugins/x) | Search posts, read timelines, look up users, and read bookmarks. | OAuth | `https://api.x.com/mcp` |
 | [XE Currency Converter](plugins/xe-currency-converter) | Convert live currencies. | None | `https://chatgpt-api.xe.com/api/mcp` |
 | [Xenition](plugins/xenition) | Create docs, decks, and apps. | None | `https://api.xenition.com/mcp` |
 | [XFA](plugins/xfa) | Query your device-trust data. | OAuth | `https://mcp.xfa.tech/mcp` |
