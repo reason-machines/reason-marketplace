@@ -3447,6 +3447,7 @@
     "./plugins/posthog",
     "./plugins/postify",
     "./plugins/postiv-ai",
+    "./plugins/postiz",
     "./plugins/postlyra",
     "./plugins/postman",
     "./plugins/postnitro",
