@@ -4,6 +4,7 @@
   "description": "Connect your Bluesky account with an app password to schedule and publish posts through Reason Social.",
   "homepage": "https://bsky.app",
   "docs": "https://reason.bot/docs/social-connectors",
+  "logo": "logo.svg",
   "auth": "api_key",
   "mcpServers": {
     "bluesky": {
