@@ -1,7 +1,7 @@
 {
   "name": "bluesky",
   "displayName": "Bluesky",
-  "description": "Connect your Bluesky account with an app password to schedule and publish posts through Reason Social.",
+  "description": "Connect your Bluesky account with an app password to schedule and publish posts through Reason Social. Deleting a post is not supported here: delete it on Bluesky.",
   "homepage": "https://bsky.app",
   "docs": "https://reason.bot/docs/social-connectors",
   "logo": "logo.svg",

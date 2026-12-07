@@ -1,7 +1,7 @@
 {
   "name": "social-x",
   "displayName": "X",
-  "description": "Connect your X account to schedule and publish posts through Reason Social.",
+  "description": "Connect your X account to schedule and publish posts through Reason Social. Deleting a post is not supported here: delete it on X.",
   "homepage": "https://x.com",
   "docs": "https://reason.bot/docs/social-connectors",
   "logo": "logo.svg",
