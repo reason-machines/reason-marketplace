@@ -1,0 +1,17 @@
+{
+  "name": "social-devto",
+  "displayName": "Dev.to",
+  "description": "Connect your Dev.to account with an API key to schedule and publish articles through Reason Social. Deleting a post is not supported here: delete it on Dev.to.",
+  "homepage": "https://dev.to",
+  "docs": "https://reason.bot/docs/social-connectors",
+  "logo": "logo.svg",
+  "auth": "api_key",
+  "mcpServers": {
+    "social-devto": {
+      "url": "https://social.reason.bot/api/reason/mcp/devto",
+      "headers": {
+        "Authorization": "Bearer $REASON_SOCIAL_MCP_KEY"
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "social-medium",
+  "displayName": "Medium",
+  "description": "Connect your Medium account with an integration token to schedule and publish stories through Reason Social. Deleting a post is not supported here: delete it on Medium.",
+  "homepage": "https://medium.com",
+  "docs": "https://reason.bot/docs/social-connectors",
+  "logo": "logo.svg",
+  "auth": "api_key",
+  "mcpServers": {
+    "social-medium": {
+      "url": "https://social.reason.bot/api/reason/mcp/medium",
+      "headers": {
+        "Authorization": "Bearer $REASON_SOCIAL_MCP_KEY"
+      }
+    }
+  }
+}

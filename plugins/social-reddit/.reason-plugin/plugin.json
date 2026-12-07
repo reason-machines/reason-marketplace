@@ -1,0 +1,17 @@
+{
+  "name": "social-reddit",
+  "displayName": "Reddit",
+  "description": "Connect your Reddit account to schedule and publish posts through Reason Social. Deleting a post is not supported here: delete it on Reddit.",
+  "homepage": "https://www.reddit.com",
+  "docs": "https://reason.bot/docs/social-connectors",
+  "logo": "logo.svg",
+  "auth": "api_key",
+  "mcpServers": {
+    "social-reddit": {
+      "url": "https://social.reason.bot/api/reason/mcp/reddit",
+      "headers": {
+        "Authorization": "Bearer $REASON_SOCIAL_MCP_KEY"
+      }
+    }
+  }
+}

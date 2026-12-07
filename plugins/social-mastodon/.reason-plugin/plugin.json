@@ -1,0 +1,17 @@
+{
+  "name": "social-mastodon",
+  "displayName": "Mastodon",
+  "description": "Connect your Mastodon account to schedule and publish posts through Reason Social. Deleting a post is not supported here: delete it on your Mastodon server.",
+  "homepage": "https://joinmastodon.org",
+  "docs": "https://reason.bot/docs/social-connectors",
+  "logo": "logo.svg",
+  "auth": "api_key",
+  "mcpServers": {
+    "social-mastodon": {
+      "url": "https://social.reason.bot/api/reason/mcp/mastodon",
+      "headers": {
+        "Authorization": "Bearer $REASON_SOCIAL_MCP_KEY"
+      }
+    }
+  }
+}

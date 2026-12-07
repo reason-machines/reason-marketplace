@@ -1,0 +1,17 @@
+{
+  "name": "social-hashnode",
+  "displayName": "Hashnode",
+  "description": "Connect your Hashnode blog with an access token to schedule and publish articles through Reason Social. Deleting a post is not supported here: delete it on Hashnode.",
+  "homepage": "https://hashnode.com",
+  "docs": "https://reason.bot/docs/social-connectors",
+  "logo": "logo.svg",
+  "auth": "api_key",
+  "mcpServers": {
+    "social-hashnode": {
+      "url": "https://social.reason.bot/api/reason/mcp/hashnode",
+      "headers": {
+        "Authorization": "Bearer $REASON_SOCIAL_MCP_KEY"
+      }
+    }
+  }
+}

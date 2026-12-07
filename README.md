@@ -10,7 +10,7 @@ software engineer, as open source.
 server, such as Linear, Sentry, Notion, Stripe, or Supabase, so a session can read
 issues, check logs, query a database, or update a ticket while it works.
 
-This repository lists 5260 plugins. It is the public catalog of what Reason offers; it holds
+This repository lists 5268 plugins. It is the public catalog of what Reason offers; it holds
 no credentials and no code that runs in your workspace.
 
 ## Add a Reason
@@ -1377,6 +1377,7 @@ Open an issue with the provider's name and its MCP server URL.
 | [Details.so](plugins/details-so) | Build from website inspiration. | OAuth | `https://details.so/mcp` |
 | [Detritus Rentals: Get a Quote](plugins/detritus-rentals-get-a-quote) | Quote jobsite services. | None | `https://mcp.detritus.us/mcp` |
 | [Dev Facts Check](plugins/dev-facts) | EOL, licences, browsers, RFCs. | None | `https://devfacts.openkrill.app/mcp` |
+| [Dev.to](plugins/social-devto) | Connect your Dev.to account with an API key to schedule and publish articles through Reason Social. Deleting a post is not supported here: delete it on Dev.to. | API key | `https://social.reason.bot/api/reason/mcp/devto` |
 | [Dex](plugins/dex) | Manage contacts and follow-ups. | OAuth | `https://mcp.getdex.com/mcp` |
 | [Dhamma Data](plugins/dhamma-data) | Research Buddhist texts. | None | `https://dhamma.fly.dev/mcp` |
 | [DharmikStudio](plugins/dharmikstudio) | Devotional audio and stories. | None | `https://studio.dharmikvibes.com/mcp` |
@@ -1403,6 +1404,7 @@ Open an issue with the provider's name and its MCP server URL.
 | [Directoryz](plugins/directoryz) | Browse directory listings. | OAuth | `https://mcp.directoryz.app/mcp` |
 | [Direkto](plugins/direkto-app) | Find suppliers and get prices. | None | `https://mcp.direkto.org/mcp` |
 | [Disclosed: Politician Trades](plugins/disclosed-politician-trades) | Congress stock trades. | None | `https://disclosedhq.com/mcp` |
+| [Discord](plugins/social-discord) | Connect your Discord server channel to schedule and publish messages through Reason Social. Deleting a post is not supported here: delete it on Discord. | API key | `https://social.reason.bot/api/reason/mcp/discord` |
 | [DiscoverCars.com](plugins/discovercars-com) | Car rental comparison platform. | None | `https://mcp.discovercars.com/mcp` |
 | [DiSCPROFiL](plugins/discprofil) | disc kişilik envanteri. | OAuth | `https://mcp.discprofil.com.tr/mcp` |
 | [Discriminantly](plugins/discriminantly) | Keep interests, places & plans. | OAuth | `https://www.discriminantly.com/mcp` |
@@ -2122,6 +2124,7 @@ Open an issue with the provider's name and its MCP server URL.
 | [Harmonic](plugins/harmonic) | Discover, research, and enrich companies and people | OAuth | `https://mcp.api.harmonic.ai` |
 | [Harmony Publishing Assistant](plugins/harmony-publishing-assistant) | Book publishing & print quotes. | None | `https://assistant-api.harmonypublishing.net/mcp` |
 | [Harvest](plugins/harvest) | Track time and review invoices. | OAuth | `https://api.harvestapp.com/mcp` |
+| [Hashnode](plugins/social-hashnode) | Connect your Hashnode blog with an access token to schedule and publish articles through Reason Social. Deleting a post is not supported here: delete it on Hashnode. | API key | `https://social.reason.bot/api/reason/mcp/hashnode` |
 | [Hatchable](plugins/hatchable) | Host apps and websites. | OAuth | `https://mcp.hatchable.com/mcp` |
 | [Haulest](plugins/haulest) | Plan a move and vet movers. | None | `https://haulest.com/mcp` |
 | [Hausia](plugins/hausia) | Encuentra vivienda con Hausia. | None | `https://mcp.hausia.io/mcp` |
@@ -2672,6 +2675,7 @@ Open an issue with the provider's name and its MCP server URL.
 | [Linepace Teleprompter](plugins/teleprompter) | Live script reader and timer. | None | `https://teleprompter.zovo.one/mcp` |
 | [Lingard](plugins/lingard) | Learn words you care about. | OAuth | `https://lingard.app/mcp` |
 | [Linked Word](plugins/linked-word) | Bible & Strong's Scripture MCP. | None | `https://linkedword.com/mcp` |
+| [LinkedIn](plugins/social-linkedin) | Connect your LinkedIn personal profile to schedule and publish posts through Reason Social. Deleting a post is not supported here: delete it on LinkedIn. | API key | `https://social.reason.bot/api/reason/mcp/linkedin` |
 | [LinkedIn Career Intelligence](plugins/linkedin-career-intelligence) | Your career move, accelerated. | API key | `https://rankedin.app/api/mcp` |
 | [LinkEmcee](plugins/linkmcp) | LinkedIn research and outreach. | OAuth | `https://app.linkmcp.io/api/mcp` |
 | [LinkIntel](plugins/linkintel) | Evidence for your next X post. | OAuth | `https://www.getlinkintel.com/api/mcp` |
@@ -2832,6 +2836,7 @@ Open an issue with the provider's name and its MCP server URL.
 | [MasterAudit](plugins/masteraudit) | Evidence-review guidance. | None | `https://api.qreality.eu/mcp/chatgpt` |
 | [MasterKi](plugins/masterki) | Make Anki flashcards. | OAuth | `https://masterki.org/mcp` |
 | [MasterPiano](plugins/masterpiano) | Piano sheet music and levels. | None | `https://masterpiano.com/mcp` |
+| [Mastodon](plugins/social-mastodon) | Connect your Mastodon account to schedule and publish posts through Reason Social. Deleting a post is not supported here: delete it on your Mastodon server. | API key | `https://social.reason.bot/api/reason/mcp/mastodon` |
 | [Mataró](plugins/mataro) | Mataró news and events. | None | `https://mataro.fm/mcp` |
 | [Match Terminal](plugins/match-terminal) | Football stats & match metrics. | None | `https://mcp.matchterminal.org/mcp` |
 | [Match with Care](plugins/match-with-care) | UK elderly care consultant. | None | `https://mcp.matchwithcare.co.uk/mcp` |
@@ -2857,6 +2862,7 @@ Open an issue with the provider's name and its MCP server URL.
 | [Mealuna](plugins/mealuna) | Pantry, lists, meals, recipes. | OAuth | `https://mcp.mealuna.eu/` |
 | [Medina Clean](plugins/medina-clean) | Book Rosa's cleaning service. | None | `https://medinaclean.com/mcp` |
 | [MediPrep Study Navigator](plugins/mediprep-study-navigator) | Map lectures to study routes. | None | `https://medi-prep-beta.vercel.app/api/mcp` |
+| [Medium](plugins/social-medium) | Connect your Medium account with an integration token to schedule and publish stories through Reason Social. Deleting a post is not supported here: delete it on Medium. | API key | `https://social.reason.bot/api/reason/mcp/medium` |
 | [MedPrice AI](plugins/medprice-ai) | Hospital cost lookup. | None | `https://mcp.medprice.ai/mcp` |
 | [MedTech by 10xAnd](plugins/medtech-by-10xand) | 510(k), MAUDE and part quotes. | None | `https://10xand.com/mcp` |
 | [Meeem](plugins/meeem) | Build websites, apps and games. | OAuth | `https://meeem.ai/mcp` |
@@ -3879,6 +3885,7 @@ Open an issue with the provider's name and its MCP server URL.
 | [recruitlayer](plugins/recruitlayer) | Manage your recruitment ops. | OAuth | `https://mcp.recruitlayer.com/mcp` |
 | [Recrutei](plugins/recrutei) | Your ATS jobs and candidates. | OAuth | `https://mcp.recrutei.com.br/mcp` |
 | [ReddGrow](plugins/reddgrow) | Get found on Reddit and AI. | OAuth | `https://mcp.reddgrow.ai/mcp` |
+| [Reddit](plugins/social-reddit) | Connect your Reddit account to schedule and publish posts through Reason Social. Deleting a post is not supported here: delete it on Reddit. | API key | `https://social.reason.bot/api/reason/mcp/reddit` |
 | [Redii](plugins/redii) | Manage employee benefits. | OAuth | `https://mcp.redii.co/mcp` |
 | [RedirHub](plugins/redirhub) | Domain redirects & short links. | OAuth | `https://mcp.redirhub.com/` |
 | [RedMo](plugins/redmo) | Live quizzes for any room. | OAuth | `https://redmo.xyz/mcp` |
@@ -5301,6 +5308,7 @@ Open an issue with the provider's name and its MCP server URL.
 | [WonderWorks](plugins/wonderworks) | Generate AI Videos & Media. | OAuth | `https://mcp.wonderworksai.com/` |
 | [Woosh](plugins/woosh) | Plan with your friends. | OAuth | `https://mcp.woosh.social/mcp` |
 | [WordByWord – Learn Languages](plugins/wordbyword-learn-languages) | Build and practice vocabulary. | OAuth | `https://api.wordbyword.io/mcp` |
+| [WordPress](plugins/social-wordpress) | Connect your WordPress site with an application password to schedule and publish posts through Reason Social. Deleting a post is not supported here: delete it on your WordPress site. | API key | `https://social.reason.bot/api/reason/mcp/wordpress` |
 | [WordPress](plugins/wordpress) | Connect your WordPress site to Reason via the miniOrange MCP gateway. | OAuth | `https://gateway.miniorange.ai/v2/mcp` |
 | [WordPress.com](plugins/wordpress-com) | Build, publish, and manage WordPress.com sites directly from Reason. | OAuth | `https://public-api.wordpress.com/wpcom/v2/mcp/v1` |
 | [Workable](plugins/workable) | Search candidates, move pipelines, and manage HR records. | OAuth | `https://mcp.workable.com/mcp` |

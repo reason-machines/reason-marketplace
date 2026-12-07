@@ -1,0 +1,17 @@
+{
+  "name": "social-discord",
+  "displayName": "Discord",
+  "description": "Connect your Discord server channel to schedule and publish messages through Reason Social. Deleting a post is not supported here: delete it on Discord.",
+  "homepage": "https://discord.com",
+  "docs": "https://reason.bot/docs/social-connectors",
+  "logo": "logo.svg",
+  "auth": "api_key",
+  "mcpServers": {
+    "social-discord": {
+      "url": "https://social.reason.bot/api/reason/mcp/discord",
+      "headers": {
+        "Authorization": "Bearer $REASON_SOCIAL_MCP_KEY"
+      }
+    }
+  }
+}
