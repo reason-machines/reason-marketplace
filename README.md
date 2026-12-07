@@ -10,7 +10,7 @@ software engineer, as open source.
 server, such as Linear, Sentry, Notion, Stripe, or Supabase, so a session can read
 issues, check logs, query a database, or update a ticket while it works.
 
-This repository lists 5261 plugins. It is the public catalog of what Reason offers; it holds
+This repository lists 5260 plugins. It is the public catalog of what Reason offers; it holds
 no credentials and no code that runs in your workspace.
 
 ## Add a Reason
@@ -3863,7 +3863,6 @@ Open an issue with the provider's name and its MCP server URL.
 | [RealOpen](plugins/realopen) | Buy a home with crypto. | OAuth | `https://mcp.realopen.app/mcp` |
 | [Realtor Reply Email Drafts](plugins/realtor-reply-email-drafts) | Draft client emails & texts. | OAuth | `https://mcp.realtorreplyai.app/mcp` |
 | [Realy Data Analytics](plugins/realy) | Read-only table analysis. | OAuth | `https://realy-mcp.vercel.app/mcp` |
-| [Reason Social](plugins/postiz) | Connect your social channels in Reason Social, then manage, schedule and publish posts through Reason. | OAuth | `https://social.reason.bot/mcp-oauth-dynamic` |
 | [Réassurez-Moi](plugins/reassurez-moi) | Loan & travel insurance quotes. | None | `https://mcp.reassurez-moi.fr/mcp` |
 | [Recall](plugins/recall) | Create flashcards. | OAuth | `https://mcp.recall.cards/mcp` |
 | [Recallr](plugins/recallr-memory) | Search and save your memories. | OAuth | `https://mcp.recallr-ai.org/mcp` |
