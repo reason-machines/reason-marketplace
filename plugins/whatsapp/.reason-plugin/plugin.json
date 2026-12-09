@@ -1,7 +1,7 @@
 {
   "name": "whatsapp",
   "displayName": "WhatsApp",
-  "description": "Manage WhatsApp Business conversations: send text, media, interactive buttons/lists, templates, reactions, read receipts, and business profile updates.",
+  "description": "Manage WhatsApp conversations via Reason's Beeper-style whatsmeow linked-device bridge (read/search chats, groups, contacts, polls, QR/phone pairing) or Meta's official WhatsApp Business Cloud API.",
   "homepage": "https://business.whatsapp.com",
   "docs": "https://developers.facebook.com/docs/whatsapp/cloud-api/get-started",
   "logo": "logo.svg",
