@@ -5097,6 +5097,7 @@
     "./plugins/whalesync",
     "./plugins/what-shipping",
     "./plugins/whatjobs",
+    "./plugins/whatsapp",
     "./plugins/whatstheid",
     "./plugins/whatsync-search",
     "./plugins/whenever",

@@ -1,0 +1,26 @@
+{
+  "name": "whatsapp",
+  "displayName": "WhatsApp",
+  "description": "Manage WhatsApp Business conversations: send text, media, interactive buttons/lists, templates, reactions, read receipts, and business profile updates.",
+  "homepage": "https://business.whatsapp.com",
+  "docs": "https://developers.facebook.com/docs/whatsapp/cloud-api/get-started",
+  "logo": "logo.svg",
+  "auth": "api_key",
+  "mcpServers": {
+    "whatsapp": {
+      "url": "https://mcp.reasonmachines.com/whatsapp/mcp",
+      "headers": {
+        "Authorization": "Bearer ${API_KEY}"
+      }
+    }
+  },
+  "skills": [
+    {
+      "name": "WhatsApp",
+      "description": "Manage WhatsApp Business conversations, templates, interactive buttons/lists, reactions, media, and business profiles via Meta Cloud API.",
+      "source": "reason-machines/skills",
+      "skill": "whatsapp",
+      "url": "https://developers.facebook.com/docs/whatsapp/cloud-api"
+    }
+  ]
+}
