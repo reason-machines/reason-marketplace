@@ -1,0 +1,26 @@
+{
+  "name": "discord",
+  "displayName": "Discord Bot",
+  "description": "Manage Discord servers, channels, threads, forums, messages, reactions, pins, DMs, roles, and moderation through a Discord bot token.",
+  "homepage": "https://discord.com",
+  "docs": "https://discord.com/developers/docs/intro",
+  "logo": "logo.svg",
+  "auth": "api_key",
+  "mcpServers": {
+    "discord": {
+      "url": "https://mcp.reasonmachines.com/discord/mcp",
+      "headers": {
+        "Authorization": "Bearer ${API_KEY}"
+      }
+    }
+  },
+  "skills": [
+    {
+      "name": "Discord Bot",
+      "description": "Manage Discord servers, channels, threads, forums, messages, reactions, pins, DMs, members, roles, and moderation.",
+      "source": "reason-machines/skills",
+      "skill": "discord",
+      "url": "https://discord.com/developers/docs/intro"
+    }
+  ]
+}
