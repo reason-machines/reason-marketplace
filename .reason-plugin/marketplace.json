@@ -2502,6 +2502,7 @@
     "./plugins/linear",
     "./plugins/lingard",
     "./plugins/linked-word",
+    "./plugins/linkedin",
     "./plugins/linkedin-career-intelligence",
     "./plugins/linkintel",
     "./plugins/linkly-url-shortener",

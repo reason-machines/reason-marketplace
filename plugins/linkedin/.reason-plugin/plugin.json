@@ -1,0 +1,14 @@
+{
+  "name": "linkedin",
+  "displayName": "LinkedIn",
+  "description": "Manage LinkedIn profiles, Company Pages, posts, carousels, comments, reactions, and engagement analytics with your LinkedIn account.",
+  "homepage": "https://www.linkedin.com",
+  "docs": "https://learn.microsoft.com/en-us/linkedin/",
+  "logo": "logo.svg",
+  "auth": "oauth",
+  "mcpServers": {
+    "linkedin": {
+      "url": "https://mcp.reasonmachines.com/linkedin/mcp"
+    }
+  }
+}
