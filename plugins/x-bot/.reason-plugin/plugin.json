@@ -1,0 +1,14 @@
+{
+  "name": "x-bot",
+  "displayName": "X (Bot)",
+  "description": "Full X (Twitter) bot management: read timelines, mentions, threads, search, and DMs; post tweets, replies, quotes, threads, and media; like, repost, bookmark, follow, and manage lists.",
+  "homepage": "https://x.com",
+  "docs": "https://docs.x.com/x-api/introduction",
+  "logo": "logo.svg",
+  "auth": "oauth",
+  "mcpServers": {
+    "x-bot": {
+      "url": "https://mcp.reasonmachines.com/x-bot/mcp"
+    }
+  }
+}

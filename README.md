@@ -10,7 +10,7 @@ software engineer, as open source.
 server, such as Linear, Sentry, Notion, Stripe, or Supabase, so a session can read
 issues, check logs, query a database, or update a ticket while it works.
 
-This repository lists 5268 plugins. It is the public catalog of what Reason offers; it holds
+This repository lists 5269 plugins. It is the public catalog of what Reason offers; it holds
 no credentials and no code that runs in your workspace.
 
 ## Add a Reason
@@ -5342,6 +5342,7 @@ Open an issue with the provider's name and its MCP server URL.
 | [WyvStudio](plugins/wyvstudio) | Branded video without a shoot. | OAuth | `https://app.wyvstudio.com/mcp` |
 | [WZRD](plugins/wzrd-rooms) | Make proposals, portals & more. | OAuth | `https://wzrd.to/api/mcp` |
 | [X](plugins/social-x) | Connect your X account to schedule and publish posts through Reason Social. Deleting a post is not supported here: delete it on X. | API key | `https://social.reason.bot/api/reason/mcp/x` |
+| [X (Bot)](plugins/x-bot) | Full X (Twitter) bot management: read timelines, mentions, threads, search, and DMs; post tweets, replies, quotes, threads, and media; like, repost, bookmark, follow, and manage lists. | OAuth | `https://mcp.reasonmachines.com/x-bot/mcp` |
 | [X Ads](plugins/x-ads) | Read ad campaigns and advertising performance. | OAuth | `https://ads-api.x.com/mcp` |
 | [X search](plugins/x) | Search posts, read timelines, look up users, and read bookmarks. | OAuth | `https://api.x.com/mcp` |
 | [XE Currency Converter](plugins/xe-currency-converter) | Convert live currencies. | None | `https://chatgpt-api.xe.com/api/mcp` |
