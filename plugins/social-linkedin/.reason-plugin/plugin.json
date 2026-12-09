@@ -1,7 +1,7 @@
 {
   "name": "social-linkedin",
-  "displayName": "LinkedIn",
-  "description": "Connect your LinkedIn personal profile to schedule and publish posts through Reason Social. Deleting a post is not supported here: delete it on LinkedIn.",
+  "displayName": "LinkedIn (Reason Social)",
+  "description": "Connect your LinkedIn (Reason Social) personal profile to schedule and publish posts through Reason Social. Deleting a post is not supported here: delete it on LinkedIn.",
   "homepage": "https://www.linkedin.com",
   "docs": "https://reason.bot/docs/social-connectors",
   "logo": "logo.svg",

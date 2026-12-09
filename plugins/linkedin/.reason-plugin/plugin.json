@@ -1,14 +1,26 @@
 {
   "name": "linkedin",
   "displayName": "LinkedIn",
-  "description": "Manage LinkedIn profiles, Company Pages, posts, carousels, comments, reactions, and engagement analytics with your LinkedIn account.",
+  "description": "Manage LinkedIn profiles, DMs/conversations, posts, carousels, comments, reactions, search, and Company Pages with your LinkedIn account.",
   "homepage": "https://www.linkedin.com",
-  "docs": "https://learn.microsoft.com/en-us/linkedin/",
+  "docs": "https://www.linkedin.com",
   "logo": "logo.svg",
-  "auth": "oauth",
+  "auth": "api_key",
   "mcpServers": {
     "linkedin": {
-      "url": "https://mcp.reasonmachines.com/linkedin/mcp"
+      "url": "https://mcp.reasonmachines.com/linkedin/mcp",
+      "headers": {
+        "Authorization": "Bearer ${API_KEY}"
+      }
     }
-  }
+  },
+  "skills": [
+    {
+      "name": "LinkedIn",
+      "description": "Manage LinkedIn profiles, DMs, posts, comments, reactions, search, and Company Pages via Reason's hosted LinkedIn MCP.",
+      "source": "reason-machines/skills",
+      "skill": "linkedin",
+      "url": "https://www.linkedin.com"
+    }
+  ]
 }

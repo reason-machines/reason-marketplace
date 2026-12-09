@@ -2675,8 +2675,8 @@ Open an issue with the provider's name and its MCP server URL.
 | [Linepace Teleprompter](plugins/teleprompter) | Live script reader and timer. | None | `https://teleprompter.zovo.one/mcp` |
 | [Lingard](plugins/lingard) | Learn words you care about. | OAuth | `https://lingard.app/mcp` |
 | [Linked Word](plugins/linked-word) | Bible & Strong's Scripture MCP. | None | `https://linkedword.com/mcp` |
-| [LinkedIn](plugins/social-linkedin) | Connect your LinkedIn personal profile to schedule and publish posts through Reason Social. Deleting a post is not supported here: delete it on LinkedIn. | API key | `https://social.reason.bot/api/reason/mcp/linkedin` |
-| [LinkedIn](plugins/linkedin) | Manage LinkedIn profiles, Company Pages, posts, carousels, comments, reactions, and engagement analytics with your LinkedIn account. | OAuth | `https://mcp.reasonmachines.com/linkedin/mcp` |
+| [LinkedIn](plugins/linkedin) | Manage LinkedIn profiles, DMs/conversations, posts, carousels, comments, reactions, search, and Company Pages with your LinkedIn account. | API key | `https://mcp.reasonmachines.com/linkedin/mcp` |
+| [LinkedIn (Reason Social)](plugins/social-linkedin) | Connect your LinkedIn (Reason Social) personal profile to schedule and publish posts through Reason Social. Deleting a post is not supported here: delete it on LinkedIn. | API key | `https://social.reason.bot/api/reason/mcp/linkedin` |
 | [LinkedIn Career Intelligence](plugins/linkedin-career-intelligence) | Your career move, accelerated. | API key | `https://rankedin.app/api/mcp` |
 | [LinkEmcee](plugins/linkmcp) | LinkedIn research and outreach. | OAuth | `https://app.linkmcp.io/api/mcp` |
 | [LinkIntel](plugins/linkintel) | Evidence for your next X post. | OAuth | `https://www.getlinkintel.com/api/mcp` |
