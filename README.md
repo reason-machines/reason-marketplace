@@ -10,7 +10,7 @@ software engineer, as open source.
 server, such as Linear, Sentry, Notion, Stripe, or Supabase, so a session can read
 issues, check logs, query a database, or update a ticket while it works.
 
-This repository lists 5272 plugins. It is the public catalog of what Reason offers; it holds
+This repository lists 5271 plugins. It is the public catalog of what Reason offers; it holds
 no credentials and no code that runs in your workspace.
 
 ## Add a Reason
@@ -1737,7 +1737,6 @@ Open an issue with the provider's name and its MCP server URL.
 | [FigureLane](plugins/figurelane) | Records and accountant reports. | OAuth | `https://figurelane.com/mcp` |
 | [FileFast](plugins/filefast) | Upload links that report back. | OAuth | `https://mcp.file.fast/mcp` |
 | [FileIt](plugins/fileit) | Family document vault. | OAuth | `https://fileit.com/mcp` |
-| [FilePost](plugins/filepost) | Upload files to public links. | OAuth | `https://filepost.dev/mcp` |
 | [FilingSpy](plugins/filingspy) | SEC filings, funds & insiders. | None | `https://filingspy.com/api/mcp/demo` |
 | [Fillo](plugins/fillo) | Build and publish forms. | OAuth | `https://fillo.so/mcp` |
 | [Fin3000](plugins/fin3000) | Belege und Buchhaltung. | OAuth | `https://api.fin3000.com/mcp` |
